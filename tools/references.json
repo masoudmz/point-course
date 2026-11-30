@@ -123,6 +123,20 @@
         "Introduction to Lattices and Order",
         "Davey–Priestley"
       ]
+    },
+    {
+      "file": "Atiyah, Macdonald - Introduction To Commutative Algebra.pdf",
+      "keys": [
+        "Atiyah, M.F.",
+        "Atiyah–Macdonald"
+      ]
+    },
+    {
+      "file": "David Eisenbud - Commutative Algebra with a View Toward Algebraic Geometry.pdf",
+      "keys": [
+        "Eisenbud, D. <em>Commutative Algebra</em>",
+        "Eisenbud ch."
+      ]
     }
   ],
   "_pending": [
@@ -255,20 +269,6 @@
         "Serre, J.-P. <em>Galois Cohomology</em>",
         "Serre, Galois Cohomology",
         "Serre ch.II"
-      ]
-    },
-    {
-      "file": "Atiyah Macdonald - Introduction to Commutative Algebra.pdf",
-      "keys": [
-        "Atiyah, M.F.",
-        "Atiyah–Macdonald"
-      ]
-    },
-    {
-      "file": "Eisenbud - Commutative Algebra.pdf",
-      "keys": [
-        "Eisenbud, D. <em>Commutative Algebra</em>",
-        "Eisenbud ch."
       ]
     },
     {
